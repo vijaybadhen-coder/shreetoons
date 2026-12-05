@@ -23,3 +23,28 @@
     }
   ]
 }
+{
+  "id": "./",
+  "name": "ShreeToons",
+  "short_name": "ShreeToons",
+  "description": "4K UHD-ready ASMR Family Entertainment",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101827",
+  "theme_color": "#174A38",
+  "lang": "hi",
+  "categories": [
+    "entertainment",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
