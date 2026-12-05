@@ -6,14 +6,8 @@
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
   "background_color": "#101827",
   "theme_color": "#174A38",
-  "lang": "hi",
-  "categories": [
-    "entertainment",
-    "education"
-  ],
   "icons": [
     {
       "src": "./icon.svg",
