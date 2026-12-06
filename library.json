@@ -1,1 +1,79 @@
+{
+  "version": 5,
+  "externalEnabled": false,
+  "episodes": [
+    {
+      "id": "custom-cartoon-01",
+      "kind": "youtube",
+      "series": "YouTube Cartoons",
+      "categories": ["Funny cartoons"],
+      "title": {"en": "Cartoon 01"},
+      "youtubeId": "gfv9Sc8CzJY"
+    },
+    {
+      "id": "custom-cartoon-02",
+      "kind": "youtube",
+      "series": "YouTube Cartoons",
+      "categories": ["Funny cartoons"],
+      "title": {"en": "Cartoon 02"},
+      "youtubeId": "bO5DloC3mpI"
+    },
+    {
+      "id": "custom-cartoon-03",
+      "kind": "youtube",
+      "series": "YouTube Cartoons",
+      "categories": ["Funny cartoons"],
+      "title": {"en": "Cartoon 03"},
+      "youtubeId": "ANNNRTO3UcY"
+    },
+    {
+      "id": "custom-cartoon-04",
+      "kind": "youtube",
+      "series": "YouTube Cartoons",
+      "categories": ["Funny cartoons"],
+      "title": {"en": "Cartoon 04"},
+      "youtubeId": "jJ8tUMgVHYc"
+    },
+    {
+      "id": "custom-cartoon-05",
+      "kind": "youtube",
+      "series": "YouTube Cartoons",
+      "categories": ["Funny cartoons"],
+      "title": {"en": "Cartoon 05"},
+      "youtubeId": "nqEUhqYIxQs"
+    },
+    {
+      "id": "custom-cartoon-06",
+      "kind": "youtube",
+      "series": "CoComelon",
+      "categories": ["Nursery rhymes"],
+      "title": {"en": "CoComelon Songs for Kids"},
+      "youtubeId": "qXcMNBQnQMM"
+    },
+    {
+      "id": "custom-cartoon-07",
+      "kind": "youtube",
+      "series": "YouTube Cartoons",
+      "categories": ["Funny cartoons"],
+      "title": {"en": "Cartoon 07"},
+      "youtubeId": "ePT8Uksevc0"
+    },
+    {
+      "id": "custom-cartoon-08",
+      "kind": "youtube",
+      "series": "YouTube Cartoons",
+      "categories": ["Funny cartoons"],
+      "title": {"en": "Cartoon 08"},
+      "youtubeId": "R3eouB2DrK0"
+    },
+    {
+      "id": "custom-cartoon-09",
+      "kind": "youtube",
+      "series": "YouTube Cartoons",
+      "categories": ["Funny cartoons"],
+      "title": {"en": "Cartoon 09"},
+      "youtubeId": "3NPbQVkG6ro"
+    }
+  ]
+}
 
